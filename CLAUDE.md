@@ -62,3 +62,7 @@ Per-site rate guard (src/providers/rate-guard.ts, state.json next to config): mi
 - ESLint `strictTypeChecked` — no `any` in src, prefer `??` over `||`, no non-null assertions, no floating promises
 - Tests use vitest with relaxed lint rules (any allowed)
 - Unused params prefixed with `_`
+
+## User-facing copy
+
+When you change CLI output, errors, help text, prompts, MCP tool descriptions, or the README, follow [docs/ui-smells.md](docs/ui-smells.md). Say what happened and the next command. Cut slogans, stack narration, emoji, and status that is always true.
